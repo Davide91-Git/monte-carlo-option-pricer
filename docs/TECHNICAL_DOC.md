@@ -4,6 +4,8 @@ This document describes the statistical and numerical foundations of the Monte C
 
 The engine follows the standard risk-neutral Monte Carlo framework for derivatives valuation.
 
+author: Davide Marra
+
 ----------
 
 ## 1. Geometric Brownian Motion under the risk-neutral measure
